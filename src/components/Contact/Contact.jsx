@@ -22,7 +22,7 @@ export default function Contact() {
         }}
       >
         <a
-          href="mailto:you@example.com"
+          href="mailto:daryelljohnson@gmail.com"
           style={{
             fontSize: "1.1rem",
             color: "#007bff",
@@ -32,7 +32,7 @@ export default function Contact() {
           Email
         </a>
         <a
-          href="https://github.com/yourusername"
+          href="https://github.com/daryelj"
           target="_blank"
           rel="noreferrer"
           style={{
@@ -42,18 +42,6 @@ export default function Contact() {
           }}
         >
           GitHub
-        </a>
-        <a
-          href="https://linkedin.com/in/yourusername"
-          target="_blank"
-          rel="noreferrer"
-          style={{
-            fontSize: "1.1rem",
-            color: "#007bff",
-            textDecoration: "none",
-          }}
-        >
-          LinkedIn
         </a>
         <a
           href="/path/to/resume.pdf"
