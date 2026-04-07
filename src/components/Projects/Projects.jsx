@@ -14,7 +14,7 @@ const projects = [
     name: "Portfolio Website",
     description:
       "Single‑page portfolio built with React showcasing projects and skills.",
-    link: "https://github.com/yourusername/portfolio",
+    link: "https://github.com/daryelj/portfolioweb",
   },
 ];
 
